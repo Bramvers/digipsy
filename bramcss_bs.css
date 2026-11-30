@@ -1,59 +1,101 @@
-.navbar-brand {
-  color: white;
-  font-size: 120px;
+/* Flip site styles, on top of Bootstrap 3 */
+
+body {
+  color: #222;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  background: #fff;
 }
 
-.nav-link {
-  padding: 20px;
-  font-size: 20px;
-  color: #FAFAFA;
+h1, h2, h3, h4 {
+  color: #1a2a4a;
+  font-weight: 600;
 }
 
-#bs-example-navbar-collapse-1{
-     background-color: #1C1C1C;
+a { color: #1f5fa8; }
+a:hover, a:focus { color: #164577; }
+
+/* Navigation */
+.navbar-inverse {
+  background-color: #1c1c1c;
+  border: 0;
+  margin-bottom: 0;
+}
+.navbar-inverse .navbar-brand {
+  color: #fff;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.navbar-inverse .navbar-nav > li > a { color: #ddd; font-size: 16px; }
+.navbar-inverse .navbar-nav > .active > a,
+.navbar-inverse .navbar-nav > .active > a:hover,
+.navbar-inverse .navbar-nav > .active > a:focus { background-color: #333; color: #fff; }
+
+/* Banner image */
+.page-banner {
+  height: 260px;
+  background-size: cover;
+  background-position: center;
 }
 
-.center {
-  margin-left: 38%;
-  margin-right: auto;
-  width: 5em
+/* Hero */
+.hero {
+  background: #f4f6f9;
+  padding: 56px 0 48px;
+  border-bottom: 1px solid #e3e7ee;
 }
+.hero h1 { font-size: 40px; margin-top: 0; max-width: 820px; }
+.hero .lead { max-width: 820px; color: #444; }
+.hero .btn { margin: 8px 8px 0 0; }
+.hero-small { padding: 40px 0 32px; }
 
+/* Sections */
+.section { padding: 56px 0; }
+.section-alt { background: #f4f6f9; }
+.section-title { margin-top: 0; margin-bottom: 32px; }
+.section-cta { text-align: center; background: #1a2a4a; color: #fff; }
+.section-cta h2 { color: #fff; margin-top: 0; }
+.section-cta .lead { color: #dfe5ee; }
 
-.col-md-6{
-  padding: 20px;
+.service-card, .post-card { margin-bottom: 24px; }
+.service-icon { width: 72px; height: 72px; object-fit: contain; display: block; margin-bottom: 12px; }
+
+.steps li, .principles li { margin-bottom: 10px; }
+
+.skills-panel dt { color: #1a2a4a; margin-top: 10px; }
+.skills-panel dd { margin-left: 0; }
+.img-rounded { margin-bottom: 20px; }
+
+/* Blog */
+.post-summary {
+  padding: 24px 0;
+  border-bottom: 1px solid #e3e7ee;
+  max-width: 760px;
 }
+.post-summary h2 { margin-top: 0; font-size: 26px; }
 
-.col-md-4 {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
+.article .container { max-width: 760px; }
+.article h1 { font-size: 38px; }
+.article h2 { font-size: 26px; margin-top: 36px; }
+.article li { margin-bottom: 8px; }
+.article-back { font-size: 15px; }
+
+/* Contact */
+.contact-email { font-size: 22px; font-weight: 600; }
+
+/* Footer */
+.site-footer {
+  background: #1c1c1c;
+  color: #bbb;
+  padding: 28px 0 16px;
+  font-size: 15px;
 }
+.site-footer a { color: #ddd; }
 
-.h2 {
-  text-align: center;
-}
-
-.form-inline {
-  position: relative;
-  float: right;
-}
-
-.jumbotron {
-  padding: ;
-}
-
-.container {
-  color: darkblue;
-  font-family: sans-serif;
-  padding: 20px;
-}
-
-.container2 {
-  background-color: #FAFAFA;
-  font-family: sans-serif;
-  padding: 200px;
-}
-
-.row {
+@media (max-width: 767px) {
+  .hero h1, .article h1 { font-size: 30px; }
+  .page-banner { height: 160px; }
+  .section { padding: 40px 0; }
 }

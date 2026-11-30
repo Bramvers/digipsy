@@ -1,201 +1,140 @@
 <!DOCTYPE html>
-<head>
 <html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flip | Psychology, analytics &amp; conversion rate optimization</title>
+  <meta name="description" content="Flip combines psychology with more than ten years of experience in digital analytics and conversion rate optimization.">
+  <meta name="author" content="Flip">
 
-  <script>
-  dataLayer = [];
-  </script>
   <!-- Google Tag Manager, loaded only after cookie consent -->
   <script src="consent.js"></script>
 
-
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
   <link rel="stylesheet" type="text/css" href="bramcss_bs.css">
-  <title>Flip - Psychology | Analytics | Conversion Rate Optimization </title>
-
-  <!--BOOTSTRAP: Latest compiled and minified CSS -->
- <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-  <!-- jQuery library -->
- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-  <!-- Latest compiled JavaScript END BOOTSTRAP-->
- <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
-
- <meta charset="UTF-8">
- <meta name="description" content="CRO, psychology and analysis">
- <meta name="keywords" content="CRO, psychology, analysis">
- <meta name="author" content="Flip">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-</html>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
 </head>
+<body>
 
-  <body>
+  <nav class="navbar navbar-inverse navbar-static-top" role="navigation">
+    <div class="container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-nav" aria-expanded="false">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="home.html">Flip</a>
+      </div>
+      <div class="collapse navbar-collapse" id="main-nav">
+        <ul class="nav navbar-nav navbar-right">
+            <li class="active"><a href="home.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-    <nav class="navbar navbar-inverse" role="navigation">
-          <div class="container-fluid">
-            <!-- Brand and toggle get grouped for better mobile display -->
-            <div class="navbar-header">
-              <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-              </button>
-              <span class="navbar-brand"><a href="home.html">Flip</a></span></div>
+    <div class="page-banner" style="background-image: url('img/england.jpg');" role="img" aria-label="Landscape in the Lake District, United Kingdom"></div>
 
+  <main role="main">
+    <section class="hero">
+      <div class="container">
+        <h1>Better online experiences, grounded in psychology and data</h1>
+        <p class="lead">Flip combines a background in psychology with more than ten years of hands-on experience in digital analytics and conversion rate optimization. The aim is simple: understand why people behave the way they do online, measure it properly, and use those insights to improve websites and digital products.</p>
+        <p>
+          <a class="btn btn-primary btn-lg" href="services.html" onclick="dataLayer.push({'event': 'buttonclick'});">View services</a>
+          <a class="btn btn-default btn-lg" href="about.html">About Flip</a>
+        </p>
+      </div>
+    </section>
 
-            <!-- Collect the nav links, forms, and other content for toggling -->
-            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-              <ul class="nav navbar-nav">
-
-                <li><a href="home.html">Home</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-
-              </ul>
-
-              <ul class="nav navbar-nav navbar-right">
-                 <li>
-
-                <!--
-                <form class="form-inline my-2 my-lg-0">
-                  <input class="form-control mr-sm-2" type="text" placeholder="Search" aria-label="Search">
-                  <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
-                </form>
-                -->
-                </li>
-              </ul>
-
-            </div><!-- /.navbar-collapse -->
-          </div><!-- /.container-fluid -->
-        </nav>
-
-    <img class="img1" src="img/englandd.jpg" height="" width="100%">
-
-   <main role="main">
-
-      <div class="jumbotron">
-        <div class="container">
-
-          <h1 class="display-3">The Flip Site</h1>
-          <h3><b>Psychology, Digital Analytics & Conversion Rate Optimization</b></h3>
-          <p>My interests - among others - are: Cognitive Psychology, Digital Analytics and Conversion Rate Optimization. Please, have a look around.</p>
-
-
-          <p><a class="btn btn-primary btn-lg" href="blog.html" role="button">Start reading &raquo;</a></p>
-
-
-
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Areas of expertise</h2>
+        <div class="row">
+          <div class="col-md-4 service-card">
+            <img src="img/psy.jpg" alt="" class="service-icon">
+            <h3>Applied psychology</h3>
+            <p>Translating established findings from cognitive and behavioral psychology into practical design and copy decisions: how people perceive information, make choices and build trust online.</p>
+            <p><a href="services.html#psychology">Learn more &raquo;</a></p>
+          </div>
+          <div class="col-md-4 service-card">
+            <img src="img/analytics.png" alt="" class="service-icon">
+            <h3>Digital analytics</h3>
+            <p>Reliable measurement as the foundation for every decision: a tracking plan that reflects business goals, a clean implementation, and dashboards that answer real questions.</p>
+            <p><a href="services.html#analytics">Learn more &raquo;</a></p>
+          </div>
+          <div class="col-md-4 service-card">
+            <img src="img/CRO.jpg" alt="" class="service-icon">
+            <h3>Conversion rate optimization</h3>
+            <p>A structured process of research, hypotheses and experiments that turns insights into measurable improvements, instead of redesigns based on opinion.</p>
+            <p><a href="services.html#cro">Learn more &raquo;</a></p>
+          </div>
         </div>
       </div>
+    </section>
 
+    <section class="section section-alt">
       <div class="container">
         <div class="row">
-          <div class="col-md-4">
-            <img  class="center "src="img/psy.jpg">
-            <h2>Psychology</h2>
-            <p>The mind. It defines us. You. Me. Everybody. Cognitive Psychology. Neurocognition. Applied psychology for business contexts. Utilize psychological principles and increase online profits.</p>
-            <p><a class="btn btn-secondary" href="blog.html" role="button">Learn more &raquo;</a> </p>
+          <div class="col-md-6">
+            <img src="img/england4.jpg" alt="Lake in the Lake District, United Kingdom" class="img-responsive img-rounded">
           </div>
-          <div class="col-md-4">
-            <img  class="center "src="img/analytics.png">
-            <h2>Analytics</h2>
-            <p>The core. Analytics is where it all starts. It defines business success. It's all about creating insights from digital data analytics, consumer research and online tools into an effective digital marketing strategy.</p>
-            <p><a class="btn btn-secondary" href="blog.html" role="button">Learn more &raquo;</a></p>
-          </div>
-          <div class="col-md-4">
-            <img  class="center" src="img/CRO.jpg">
-            <h2>C.R.O.</h2>
-            <p>The art. Combining insights from data analysis, user psychology and online persuasion into the compelling mechanisms of digital marketing. Start with Conversion Rate Optimization.</p>
-            <p><a class="btn btn-secondary" href="blog.html" role="button" onclick="dataLayer.push({'event': 'buttonclick'});">Learn more&raquo;</a></p>
+          <div class="col-md-6">
+            <h2>How I work</h2>
+            <p>Good optimization starts with understanding, not with guesses. Every project follows the same principles:</p>
+            <ol class="steps">
+              <li><strong>Measure first.</strong> Make sure the data is complete and trustworthy before drawing conclusions from it.</li>
+              <li><strong>Understand the user.</strong> Combine quantitative data with qualitative research and psychological insight to find out <em>why</em> visitors drop off.</li>
+              <li><strong>Test, don't guess.</strong> Turn insights into clear hypotheses and validate them with experiments wherever traffic allows.</li>
+              <li><strong>Share the learning.</strong> Document results, including tests that did not win, so the whole organization gets smarter.</li>
+            </ol>
           </div>
         </div>
-     </div>
-
-
-
-
-        </div>
-
-
-
-          <div class="container">
-              <div class="row">
-              <div class="col-md-6">
-                <img class="img1" src="img/england3.jpg" height="" width="100%">
-              </div>
-
-              <div class="col-md-1">
-              </div>
-
-              <div class="col-md-4">
-                <p class="center"><h3>Acknowledgement</h3></p>
-                <p>This site was built in bootstrap/html/css and is hosted on github. It uses Google Analytics through Google Tag Manager, but only if you allow it in the cookie banner. You can change your choice at any time via "Cookie settings" at the bottom of the page.</p>
-              <div class="col-md-1">
-              </div>
-
-            </div>
-            </div>
-
-            <div class="row">
-              <div class="col-md-1">
-              </div>
-              <div class="col-md-4">
-                <p class="center"><h3>Tools</h3></p>
-                <p>Some digital tools in the kit: Google Analytics, Tag Manager and Looker Studio (formerly Data Studio). GitHub Desktop, Firefox and Chrome.</p>
-              </div>
-              <div class="col-md-1">
-              </div>
-
-              <div class="col-md-6">
-                <img class="" src="img/england5.jpg" alt=""height="" width="100%">
-              </div>
-            </div>
-
-
-            <div class="row">
-              <div class="col-md-6">
-                <img class="img1" src="img/england4.jpg" height="" width="100%">
-              </div>
-              <div class="col-md-1">
-              </div>
-              <div class="col-md-4">
-                 <p class="center"><h3>Inspiration</h3></p>
-                 <p>The photos were taken in the Lake District, UK. It's a place of amazing natural beauty. Go there, if you have the chance!</p>
-               <div class="col-md-1">
-               </div>
-
-              </div>
-            </div>
-        <hr>
-
-        <div class="container">
-          <div class="row">
-            <div class="col-md-12">
-              <h2>Goodbye</h2>
-              <p>Thanks for visiting. Goodbye!</p>
-            </div>
-          </div>
-       </div>
-
-
-      </div> <!-- /container -->
-
       </div>
-        <img class="img1" src="img/england2.jpg" height="" width="100%">
+    </section>
 
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">From the blog</h2>
+        <div class="row">
+          <div class="col-md-4 post-card">
+            <h3><a href="blog-online-persuasion.html">Online persuasion: UX principles that help users decide</a></h3>
+            <p>Six principles of influence, and how to apply them ethically in interface design.</p>
+          </div>
+          <div class="col-md-4 post-card">
+            <h3><a href="blog-cognitive-psychology-marketing.html">Cognitive psychology in marketing</a></h3>
+            <p>Attention, memory and decision-making: what the mind's limits mean for your website.</p>
+          </div>
+          <div class="col-md-4 post-card">
+            <h3><a href="blog-neuromarketing.html">Neuromarketing: what it can and cannot tell you</a></h3>
+            <p>A realistic look at brain and biometric research in marketing, and the lessons that hold up.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <footer class="container">
+    <section class="section section-cta">
+      <div class="container">
+        <h2>Interested in working together?</h2>
+        <p class="lead">Whether it is a measurement question, a website that underperforms or a team that wants to start testing: get in touch.</p>
+        <p><a class="btn btn-primary btn-lg" href="contact.html">Get in touch</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Flip</strong> &middot; Psychology, digital analytics &amp; conversion rate optimization</p>
       <p>&copy; Flip</p>
-    </footer>
+    </div>
+  </footer>
 
-    <!-- Bootstrap core JavaScript
-    ================================================== -->
-    <!-- Placed at the end of the document so the pages load faster -->
-<!--
-    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
-    <script>window.jQuery || document.write('<script src="../../assets/js/vendor/jquery-slim.min.js"><\/script>')</script>
-    <script src="../../assets/js/vendor/popper.min.js"></script>
-    <script src="../../dist/js/bootstrap.min.js"></script>-->
-  </body>
+</body>
 </html>

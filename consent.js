@@ -105,7 +105,7 @@
       event.preventDefault();
       showBanner();
     });
-    var footer = document.querySelector('footer');
+    var footer = document.querySelector('footer .container') || document.querySelector('footer');
     var holder = document.createElement('p');
     holder.appendChild(link);
     (footer || document.body).appendChild(holder);
